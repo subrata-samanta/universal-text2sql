@@ -1,4 +1,4 @@
-# Universal Text-to-SQL Agent
+# Universal text-to-SQL agent (LangGraph) for SQLite, PostgreSQL and MySQL
 
 [![CI](https://github.com/subrata-samanta/universal-text2sql/actions/workflows/ci.yml/badge.svg)](https://github.com/subrata-samanta/universal-text2sql/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -412,6 +412,8 @@ covered by the LLM glossary's synonym pass.
 ### 1. Install
 
 ```bash
+git clone https://github.com/subrata-samanta/universal-text2sql.git
+cd universal-text2sql
 pip install -r requirements.txt
 ```
 
@@ -694,3 +696,9 @@ URL; a `CITATION.cff` is welcome as a contribution if there's demand for it.
 
 Licensed under the [MIT License](LICENSE) — free for personal, academic, and
 commercial use.
+
+## Related projects
+
+- [text-to-sql-drgc-agent](https://github.com/subrata-samanta/text-to-sql-drgc-agent): four-stage text-to-SQL agent with self-correction (LangGraph, Groq)
+- [ai-ready-retail-data-genie-demo](https://github.com/subrata-samanta/ai-ready-retail-data-genie-demo): messy retail data turned into a semantic layer Databricks Genie can query
+- [genie_dab_demo](https://github.com/subrata-samanta/genie_dab_demo): CI/CD for a Databricks Genie space with GitHub Actions and bundles
